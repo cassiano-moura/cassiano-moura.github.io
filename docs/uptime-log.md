@@ -9,9 +9,9 @@
 | :--- | :--- | :--- |
 | **Service Status** | `OPERATIONAL` | 🟢 |
 | **HTTP Status Code** | `200` | OK |
-| **Response Latency** | `148.41 ms` | Optimal |
-| **SSL Certificate Expiry** | `32 days remaining` | 🔒 |
-| **Last Inspection** | `27/11/2026 17:50:04 BRT` (`2026-11-27 20:50:04 UTC`) | Checked |
+| **Response Latency** | `124.46 ms` | Optimal |
+| **SSL Certificate Expiry** | `28 days remaining` | 🔒 |
+| **Last Inspection** | `30/11/2026 22:24:20 BRT` (`2026-12-01 01:24:20 UTC`) | Checked |
 
 ---
 
@@ -19,6 +19,7 @@
 
 | Date / Time (BRT) | Status | Code | Latency | SSL Remaining |
 | :--- | :---: | :---: | :---: | :---: |
+| 30/11/2026 22:24:20 BRT | 🟢 `OPERATIONAL` | `200` | `124.46 ms` | `28 days` |
 | 27/11/2026 17:50:04 BRT | 🟢 `OPERATIONAL` | `200` | `148.41 ms` | `32 days` |
 | 25/11/2026 18:18:10 BRT | 🟢 `OPERATIONAL` | `200` | `171.49 ms` | `34 days` |
 | 23/11/2026 20:33:54 BRT | 🟢 `OPERATIONAL` | `200` | `295.25 ms` | `36 days` |
