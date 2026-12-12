@@ -1,12 +1,12 @@
 {
   "last_check": {
-    "timestamp_utc": "2026-12-10 02:36:23 UTC",
-    "timestamp_brt": "09/12/2026 23:36:23 BRT",
+    "timestamp_utc": "2026-12-12 05:25:02 UTC",
+    "timestamp_brt": "12/12/2026 02:25:02 BRT",
     "target_url": "https://cassiano-moura.github.io/",
     "status_code": 200,
     "status_text": "OPERATIONAL",
-    "latency_ms": 108.01,
-    "ssl_days_remaining": 78,
+    "latency_ms": 308.12,
+    "ssl_days_remaining": 76,
     "error": null
   },
   "summary": {
@@ -15,6 +15,16 @@
     "total_checks_recorded": 30
   },
   "history": [
+    {
+      "timestamp_utc": "2026-12-12 05:25:02 UTC",
+      "timestamp_brt": "12/12/2026 02:25:02 BRT",
+      "target_url": "https://cassiano-moura.github.io/",
+      "status_code": 200,
+      "status_text": "OPERATIONAL",
+      "latency_ms": 308.12,
+      "ssl_days_remaining": 76,
+      "error": null
+    },
     {
       "timestamp_utc": "2026-12-10 02:36:23 UTC",
       "timestamp_brt": "09/12/2026 23:36:23 BRT",
@@ -303,16 +313,6 @@
       "status_text": "OPERATIONAL",
       "latency_ms": 175.59,
       "ssl_days_remaining": 29,
-      "error": null
-    },
-    {
-      "timestamp_utc": "2026-09-30 17:46:03 UTC",
-      "timestamp_brt": "30/09/2026 14:46:03 BRT",
-      "target_url": "https://cassiano-moura.github.io/",
-      "status_code": 200,
-      "status_text": "OPERATIONAL",
-      "latency_ms": 98.11,
-      "ssl_days_remaining": 31,
       "error": null
     }
   ]
